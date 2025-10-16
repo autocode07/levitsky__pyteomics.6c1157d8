@@ -1,0 +1,10 @@
+*build/
+*dist/
+__pycache__
+*.egg-info
+*.pyc
+.ipynb_checkpoints
+.vscode
+*.diff
+tests/unimod.db
+tests/parallel.log
