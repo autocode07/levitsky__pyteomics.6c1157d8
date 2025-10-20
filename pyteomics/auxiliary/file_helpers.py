@@ -868,9 +868,15 @@ def _make_chain(reader, readername, full_output=False):
         return dispatch_from_iterable(args, **kwargs)
 
     def dispatch_from_iterable(args, **kwargs):
-        if kwargs.get('full_output', full_output):
-            return concat_results(*args, **kwargs)
-        return _chain(*args, **kwargs)
+        """Chain :py:func:`{0}` for several files.
+            Keyword arguments are passed to the :py:func:`{0}` function.
+
+            Parameters
+            ----------
+            files : iterable
+                Iterable of file names or file objects.
+            """.format(readername)
+        return _iter(args, kwargs)
 
     dispatch.__doc__ = """Chain :py:func:`{0}` for several files.
         Positional arguments should be file names or file objects.

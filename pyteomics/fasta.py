@@ -157,17 +157,16 @@ class FASTABase(object):
     _comments = set('>;')
 
     def __init__(self, source, **kwargs):
-        self._ignore_comments = kwargs.pop('ignore_comments', False)
-        parser = kwargs.pop('parser', None)
-        if parser is not None:
-            self.parser = parser
-        super(FASTABase, self).__init__(source, **kwargs)
+        """TODO: Implement this function"""
+        pass
 
     def _is_comment(self, line):
-        return line[0] in self._comments
+        """TODO: Implement this function"""
+        pass
 
     def get_entry(self, key):
-        raise NotImplementedError
+        """TODO: Implement this function"""
+        pass
 
 
 class FASTA(FASTABase, aux.FileReader):
